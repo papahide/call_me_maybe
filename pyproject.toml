@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "paapahid", email = "paapahid@student.42.fr" }
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.11, <3.15"
 dependencies = [
     "llm-sdk",
     "numpy>=2.4.6",
